@@ -6,6 +6,10 @@ on:
   schedule:
     - cron:  '32 * * * *'
 
+permissions:
+  contents: write
+  actions: write
+
 jobs:
 
   build:
@@ -13,22 +17,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
 
-    - name: Set up Go 1.x
-      uses: actions/setup-go@v2
+    # GitHub disables scheduled workflows after 60 days without repository
+    # activity. Re-enabling the workflow resets that timer.
+    - name: Keep schedule alive
+      run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/go.yml/enable"
+      env:
+        GH_TOKEN: ${{ github.token }}
+
+    - name: Check out code
+      uses: actions/checkout@v7
+
+    - name: Set up Go
+      uses: actions/setup-go@v7
       with:
-        go-version: ^1.13
-      id: go
-
-    - name: Check out code into the Go module directory
-      uses: actions/checkout@v2
-
-    - name: Get dependencies
-      run: |
-        go get -v -t -d ./...
-        if [ -f Gopkg.toml ]; then
-            curl https://raw.githubusercontent.com/golang/dep/master/install.sh | sh
-            dep ensure
-        fi
+        go-version: stable
 
     - name: Build and Generate
       run: go run builder.go > README.md
