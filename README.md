@@ -14,6 +14,12 @@
 	<a href="https://chaos.social/web/accounts/227899" target="_blank">
 		<img src="https://img.shields.io/mastodon/follow/227899?domain=https%3A%2F%2Fchaos.social&style=for-the-badge&color=blue&label=mastodon" alt="Mastodon">
 	</a>
+	<a href="https://bsky.app/profile/pinpox.com" target="_blank">
+		<img src="https://img.shields.io/bluesky/followers/pinpox.com?style=for-the-badge&color=blue&label=bluesky" alt="Bluesky">
+	</a>
+	<a href="https://twitter.com/pinp0x" target="_blank">
+		<img src="https://img.shields.io/static/v1?label=twitter&message=@pinp0x&color=blue&style=for-the-badge" alt="Twitter">
+	</a>
 </p>
 
 <table>
