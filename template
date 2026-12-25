@@ -24,7 +24,7 @@
 		<td>
 			Hi, there👋! I like to tinker with all sorts of stuff, and maintain a <a
 					href="https://pablo.tools" target="_blank">personal
-					website</a>. Below you find some of the <a
+					website and blog</a>. Below you find some of the <a
 				href="https://pablo.tools" target="_blank">latest posts</a>.
 		</td>
 	</tr>
