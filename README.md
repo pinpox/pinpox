@@ -37,11 +37,11 @@
 
 
 ## Computers:
+- [Nixpkgs maintenance status](https://pablo.tools/blog/computers/nixpkgs-maintenance/)
+- [One age identity, multiple YubiKeys](https://pablo.tools/blog/computers/one-age-identity-multiple-yubikeys/)
+- [Adaptive themes in Sway and Neovim](https://pablo.tools/blog/computers/adaptive-themes-sway/)
 - [Home-assistant Macropad](https://pablo.tools/blog/computers/home-assistant-macropad/)
 - [System-wide colorscheme](https://pablo.tools/blog/computers/system-wide-colorscheme/)
-- [Lollypops: Let's build a deployment tool!](https://pablo.tools/blog/computers/lollypops-deployment/)
-- [Mustache file templating in Nix](https://pablo.tools/blog/computers/nix-mustache-templates/)
-- [Hugo to Zola](https://pablo.tools/blog/computers/blog-to-zola/)
 
 
 ## Electronics:
@@ -53,14 +53,18 @@
 
 
 ## Motorcycles:
+- [Über die Adria](https://pablo.tools/blog/motorcycles/ueber-die-adria/)
 - [Es lebt!](https://pablo.tools/blog/motorcycles/r100gs-erster-start/)
 - [Ventildeckel überarbeiten](https://pablo.tools/blog/motorcycles/r100gs-ventildeckel/)
 - [Zusammenbau des Motors](https://pablo.tools/blog/motorcycles/r100gs-motor-zusammenbau/)
 - [Bremszange Instandsetzen](https://pablo.tools/blog/motorcycles/bremszange/)
-- [Ventile einschleifen](https://pablo.tools/blog/motorcycles/r100gs-ventile-einschleifen/)
 
 
 ## Random:
+- [Custom Global Notification Sound in Matrix](https://pablo.tools/blog/random/matrix-notification-sound/)
+- [BTRFS Raid1 insides files](https://pablo.tools/blog/random/btrfs-raid1-files/)
+- [How I install NixOS in 2025](https://pablo.tools/blog/random/nixos-install-2025/)
+- [Banana Cursor for Wayland](https://pablo.tools/blog/random/banana-cursor/)
 - [Low-barrier posts](https://pablo.tools/blog/random/low-barrier-posts/)
 
 
