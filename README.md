@@ -28,7 +28,7 @@
 			Hi there 👋 I like to tinker with all sorts of stuff and maintain a <a
 					href="https://pablo.tools" target="_blank">personal
 					website and blog</a>. Below you'll find some of my <a
-				href="https://pablo.tools" target="_blank">latest posts</a>.
+				href="https://pablo.tools/blog/" target="_blank">latest posts</a>.
 			<br><br>
 			I currently work as a freelancer, mostly on open-source software. If you want to hire me, <a href="https://pinpox.com" target="_blank">get in touch</a>.
 		</td>
