@@ -11,8 +11,8 @@
 	<a href="https://github.com/pinpox" target="_blank">
 		<img src="https://img.shields.io/github/followers/pinpox?label=Github&style=for-the-badge&color=blue" alt="Github">
 	</a>
-	<a href="https://chaos.social/web/accounts/227899" target="_blank">
-		<img src="https://img.shields.io/mastodon/follow/227899?domain=https%3A%2F%2Fchaos.social&style=for-the-badge&color=blue&label=mastodon" alt="Mastodon">
+	<a href="https://chaos.social/@pinpox" target="_blank">
+		<img src="https://img.shields.io/mastodon/follow/305351?domain=https%3A%2F%2Fchaos.social&style=for-the-badge&color=blue&label=mastodon" alt="Mastodon">
 	</a>
 	<a href="https://bsky.app/profile/pinpox.com" target="_blank">
 		<img src="https://img.shields.io/bluesky/followers/pinpox.com?style=for-the-badge&color=blue&label=bluesky" alt="Bluesky">
