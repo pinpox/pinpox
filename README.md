@@ -29,6 +29,8 @@
 					href="https://pablo.tools" target="_blank">personal
 					website and blog</a>. Below you find some of the <a
 				href="https://pablo.tools" target="_blank">latest posts</a>.
+			I work as a freelancer. If you want to hire me, get in touch at <a
+				href="https://pinpox.com" target="_blank">pinpox.com</a>.
 		</td>
 	</tr>
 </table>
