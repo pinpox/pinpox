@@ -25,13 +25,12 @@
 <table>
 	<tr>
 		<td>
-			Hi, there👋! I like to tinker with all sorts of stuff, and maintain a <a
+			Hi there 👋 I like to tinker with all sorts of stuff and maintain a <a
 					href="https://pablo.tools" target="_blank">personal
-					website and blog</a>. Below you find some of the <a
+					website and blog</a>. Below you'll find some of my <a
 				href="https://pablo.tools" target="_blank">latest posts</a>.
 			<br><br>
-			I work as a freelancer. If you want to hire me, get in touch at <a
-				href="https://pinpox.com" target="_blank">pinpox.com</a>.
+			I currently work as a freelancer, mostly on open-source software. If you want to hire me, <a href="https://pinpox.com" target="_blank">get in touch</a>.
 		</td>
 	</tr>
 </table>
